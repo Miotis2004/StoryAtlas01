@@ -1,0 +1,465 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01DE86EDB1274C199D441C8B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A9B561F2A4647F99E3AA346 /* SettingsView.swift */; };
+		0A28F03ED716440386752D78 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB59A4D03A624A5D9CC0BB87 /* DetailView.swift */; };
+		0EC6C38D54704E058F3FDDF0 /* EmptyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6D2AB15AEF14937B4E73477 /* EmptyState.swift */; };
+		12455B36527646A78E01D24E /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 556673DAE26C4CF89660824F /* LocationService.swift */; };
+		186DCCD0435D429986D50865 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AA0463F2779492FA7269410 /* Persistence.swift */; };
+		233FE20F50F74C9B88E9C922 /* ResearchNoteEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A53479093F3142D5843CF070 /* ResearchNoteEditorView.swift */; };
+		2453F3A039D743CD9B5C1521 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B81605721C84FDFA7D912A4 /* ContentView.swift */; };
+		254E0B2C87ED4A10AD323237 /* MarkdownExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC5595DAFB144478A33460DD /* MarkdownExportService.swift */; };
+		2898EDE18DF948DA80478FB8 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19F0397FBE8145A8B6CACEC4 /* DashboardView.swift */; };
+		2E4044C6D111494F96C79DC7 /* ResearchNotesMiddleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAFA4365BAC544539A13B61A /* ResearchNotesMiddleView.swift */; };
+		2E539B2EBC7C4338AAB5A99D /* ChapterEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CA52C083474F85B3BD0290 /* ChapterEditorView.swift */; };
+		3193F6A43DF3486BB4F9C6D1 /* SceneEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC815C2EDF4546AC9D509E9E /* SceneEditorView.swift */; };
+		34E4A1134ED34E41959A2637 /* SearchResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73568BA6D1CF4787B8B74C98 /* SearchResultsView.swift */; };
+		388407C633DF462497A4E0BC /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A375D06D79EE428B81E071D8 /* AppState.swift */; };
+		397688EAAC544C67A1A55EBE /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB8D0470B85E42D7B7E9D30D /* Models.swift */; };
+		4EBDA16D40824E2EAD9F6754 /* JSONImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 537917591042413480C84200 /* JSONImportService.swift */; };
+		5623EF269FE24DE182202070 /* LocationEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8496AA90435648FE99399441 /* LocationEditorView.swift */; };
+		9187541C5651419583C216BC /* SceneService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 493F3E1CBEE64C55BDF503D6 /* SceneService.swift */; };
+		940EEBD1947F47598837E395 /* ChapterService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2047B563A794B18A39AE589 /* ChapterService.swift */; };
+		95878E169F914DF8B57BF7B2 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F18639E35FAF4FFD8E5626CF /* SidebarView.swift */; };
+		9625669DDD9E4F69B53F34F0 /* JSONExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E90194D820E6476DB536F9CC /* JSONExportService.swift */; };
+		A6D9E300656246178E82AD98 /* StoryAtlasApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4FE6D9EB9444050AFAA2A10 /* StoryAtlasApp.swift */; };
+		A9E2E784793444DCB68E0C79 /* CharacterEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEBF708A67EA473A8D6EC654 /* CharacterEditorView.swift */; };
+		BD9311E40B1740C7A20E9968 /* LocationsMiddleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672E01B57B7B49CA83BCB21A /* LocationsMiddleView.swift */; };
+		CA2AA86B49A64BB1A2A18E8F /* SettingsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C9F6FF85DF4D98B39A1878 /* SettingsService.swift */; };
+		D0AF964350F6486683D1CC7D /* ScenesMiddleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2D1B464E1914BA594F00408 /* ScenesMiddleView.swift */; };
+		D49ADACC1E314AC4A981D376 /* ChaptersMiddleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91F2EB3E66FA4ACCAACC73E0 /* ChaptersMiddleView.swift */; };
+		DC3FEDEDA80745FBA232F48F /* CharactersMiddleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FEFD33FD230470F98B072BE /* CharactersMiddleView.swift */; };
+		E601A620BFE140BA921BD7B3 /* ResearchNoteService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 089554FCCB7548F7BFD3C057 /* ResearchNoteService.swift */; };
+		EF7A83386E0545BC9DB0E0B0 /* CharacterService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FE02F88D48C445FB2602BC4 /* CharacterService.swift */; };
+		FD24A4549E954F6FB75A467B /* MiddleColumnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63F20342FECF48C1B7BC13B2 /* MiddleColumnView.swift */; };
+		FD756FAE5343484E86AE5D82 /* FileOperations.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E1FC5BD3DC48849774872F /* FileOperations.swift */; };
+		FE0D9163B3F94F09BFB079D1 /* ProjectService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF309E15961640A984BC45A2 /* ProjectService.swift */; };
+		FEFD234D60394714A3BB2A1D /* SearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C1D32DBB68542CF8CBF8CDB /* SearchService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		089554FCCB7548F7BFD3C057 /* ResearchNoteService.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = ResearchNoteService.swift; sourceTree = "<group>"; };
+		19F0397FBE8145A8B6CACEC4 /* DashboardView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		2B81605721C84FDFA7D912A4 /* ContentView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		493F3E1CBEE64C55BDF503D6 /* SceneService.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = SceneService.swift; sourceTree = "<group>"; };
+		4A9B561F2A4647F99E3AA346 /* SettingsView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		537917591042413480C84200 /* JSONImportService.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = JSONImportService.swift; sourceTree = "<group>"; };
+		556673DAE26C4CF89660824F /* LocationService.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		5AA0463F2779492FA7269410 /* Persistence.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		5FEFD33FD230470F98B072BE /* CharactersMiddleView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = CharactersMiddleView.swift; sourceTree = "<group>"; };
+		63F20342FECF48C1B7BC13B2 /* MiddleColumnView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = MiddleColumnView.swift; sourceTree = "<group>"; };
+		672E01B57B7B49CA83BCB21A /* LocationsMiddleView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = LocationsMiddleView.swift; sourceTree = "<group>"; };
+		6FE02F88D48C445FB2602BC4 /* CharacterService.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = CharacterService.swift; sourceTree = "<group>"; };
+		73568BA6D1CF4787B8B74C98 /* SearchResultsView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = SearchResultsView.swift; sourceTree = "<group>"; };
+		7C1D32DBB68542CF8CBF8CDB /* SearchService.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = SearchService.swift; sourceTree = "<group>"; };
+		8496AA90435648FE99399441 /* LocationEditorView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = LocationEditorView.swift; sourceTree = "<group>"; };
+		84CA52C083474F85B3BD0290 /* ChapterEditorView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = ChapterEditorView.swift; sourceTree = "<group>"; };
+		91F2EB3E66FA4ACCAACC73E0 /* ChaptersMiddleView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = ChaptersMiddleView.swift; sourceTree = "<group>"; };
+		A375D06D79EE428B81E071D8 /* AppState.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		A4C9F6FF85DF4D98B39A1878 /* SettingsService.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = SettingsService.swift; sourceTree = "<group>"; };
+		A4FE6D9EB9444050AFAA2A10 /* StoryAtlasApp.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = StoryAtlasApp.swift; sourceTree = "<group>"; };
+		A53479093F3142D5843CF070 /* ResearchNoteEditorView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = ResearchNoteEditorView.swift; sourceTree = "<group>"; };
+		AB8D0470B85E42D7B7E9D30D /* Models.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B2047B563A794B18A39AE589 /* ChapterService.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = ChapterService.swift; sourceTree = "<group>"; };
+		C47AC1C385EE4E1C95AA25C8 /* StoryAtlas.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = StoryAtlas.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC815C2EDF4546AC9D509E9E /* SceneEditorView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = SceneEditorView.swift; sourceTree = "<group>"; };
+		D0E1FC5BD3DC48849774872F /* FileOperations.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = FileOperations.swift; sourceTree = "<group>"; };
+		DAFA4365BAC544539A13B61A /* ResearchNotesMiddleView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = ResearchNotesMiddleView.swift; sourceTree = "<group>"; };
+		DC5595DAFB144478A33460DD /* MarkdownExportService.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = MarkdownExportService.swift; sourceTree = "<group>"; };
+		E2D1B464E1914BA594F00408 /* ScenesMiddleView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = ScenesMiddleView.swift; sourceTree = "<group>"; };
+		E6D2AB15AEF14937B4E73477 /* EmptyState.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = EmptyState.swift; sourceTree = "<group>"; };
+		E90194D820E6476DB536F9CC /* JSONExportService.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = JSONExportService.swift; sourceTree = "<group>"; };
+		EB59A4D03A624A5D9CC0BB87 /* DetailView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		EEBF708A67EA473A8D6EC654 /* CharacterEditorView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = CharacterEditorView.swift; sourceTree = "<group>"; };
+		EF309E15961640A984BC45A2 /* ProjectService.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = ProjectService.swift; sourceTree = "<group>"; };
+		F18639E35FAF4FFD8E5626CF /* SidebarView.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8FFA4EE3F7F54952B459EFF6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		21FB6A147D794DC6BCC87F46 /* StoryAtlas */ = {
+			isa = PBXGroup;
+			children = (
+				6B4A78BFC3324118994B6028 /* Components */,
+				8D11C021B01046F2A827B7AE /* Models */,
+				75E8E4156E84419984D91FE0 /* Services */,
+				932C6CC1E98C4D5FAD216708 /* Views */,
+				A375D06D79EE428B81E071D8 /* AppState.swift */,
+				A4FE6D9EB9444050AFAA2A10 /* StoryAtlasApp.swift */,
+				F50FB89A95AE4CE3A3BB637B /* Products */,
+			);
+			path = StoryAtlas;
+			sourceTree = "<group>";
+		};
+		6B4A78BFC3324118994B6028 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				E6D2AB15AEF14937B4E73477 /* EmptyState.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		75E8E4156E84419984D91FE0 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B2047B563A794B18A39AE589 /* ChapterService.swift */,
+				6FE02F88D48C445FB2602BC4 /* CharacterService.swift */,
+				D0E1FC5BD3DC48849774872F /* FileOperations.swift */,
+				E90194D820E6476DB536F9CC /* JSONExportService.swift */,
+				537917591042413480C84200 /* JSONImportService.swift */,
+				556673DAE26C4CF89660824F /* LocationService.swift */,
+				DC5595DAFB144478A33460DD /* MarkdownExportService.swift */,
+				5AA0463F2779492FA7269410 /* Persistence.swift */,
+				EF309E15961640A984BC45A2 /* ProjectService.swift */,
+				089554FCCB7548F7BFD3C057 /* ResearchNoteService.swift */,
+				493F3E1CBEE64C55BDF503D6 /* SceneService.swift */,
+				7C1D32DBB68542CF8CBF8CDB /* SearchService.swift */,
+				A4C9F6FF85DF4D98B39A1878 /* SettingsService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8D11C021B01046F2A827B7AE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AB8D0470B85E42D7B7E9D30D /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		932C6CC1E98C4D5FAD216708 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				84CA52C083474F85B3BD0290 /* ChapterEditorView.swift */,
+				91F2EB3E66FA4ACCAACC73E0 /* ChaptersMiddleView.swift */,
+				EEBF708A67EA473A8D6EC654 /* CharacterEditorView.swift */,
+				5FEFD33FD230470F98B072BE /* CharactersMiddleView.swift */,
+				2B81605721C84FDFA7D912A4 /* ContentView.swift */,
+				19F0397FBE8145A8B6CACEC4 /* DashboardView.swift */,
+				EB59A4D03A624A5D9CC0BB87 /* DetailView.swift */,
+				8496AA90435648FE99399441 /* LocationEditorView.swift */,
+				672E01B57B7B49CA83BCB21A /* LocationsMiddleView.swift */,
+				63F20342FECF48C1B7BC13B2 /* MiddleColumnView.swift */,
+				A53479093F3142D5843CF070 /* ResearchNoteEditorView.swift */,
+				DAFA4365BAC544539A13B61A /* ResearchNotesMiddleView.swift */,
+				CC815C2EDF4546AC9D509E9E /* SceneEditorView.swift */,
+				E2D1B464E1914BA594F00408 /* ScenesMiddleView.swift */,
+				73568BA6D1CF4787B8B74C98 /* SearchResultsView.swift */,
+				4A9B561F2A4647F99E3AA346 /* SettingsView.swift */,
+				F18639E35FAF4FFD8E5626CF /* SidebarView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F50FB89A95AE4CE3A3BB637B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C47AC1C385EE4E1C95AA25C8 /* StoryAtlas.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A4F870111F8449F0B6F3912E /* StoryAtlas */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 699CFD6F090B46419C316C26 /* Build configuration list for PBXNativeTarget "StoryAtlas" */;
+			buildPhases = (
+				585393E3198F4955BA89E303 /* Sources */,
+				8FFA4EE3F7F54952B459EFF6 /* Frameworks */,
+				7E576A732FD34E459F7DF199 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StoryAtlas;
+			productName = StoryAtlas;
+			productReference = C47AC1C385EE4E1C95AA25C8 /* StoryAtlas.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D1BDC445191249D8AF3BA27B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					A4F870111F8449F0B6F3912E = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 53BFC0A63A3B48BE886405F9 /* Build configuration list for PBXProject "StoryAtlas" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 21FB6A147D794DC6BCC87F46 /* StoryAtlas */;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F50FB89A95AE4CE3A3BB637B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A4F870111F8449F0B6F3912E /* StoryAtlas */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7E576A732FD34E459F7DF199 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		585393E3198F4955BA89E303 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				388407C633DF462497A4E0BC /* AppState.swift in Sources */,
+				0EC6C38D54704E058F3FDDF0 /* EmptyState.swift in Sources */,
+				397688EAAC544C67A1A55EBE /* Models.swift in Sources */,
+				940EEBD1947F47598837E395 /* ChapterService.swift in Sources */,
+				EF7A83386E0545BC9DB0E0B0 /* CharacterService.swift in Sources */,
+				FD756FAE5343484E86AE5D82 /* FileOperations.swift in Sources */,
+				9625669DDD9E4F69B53F34F0 /* JSONExportService.swift in Sources */,
+				4EBDA16D40824E2EAD9F6754 /* JSONImportService.swift in Sources */,
+				12455B36527646A78E01D24E /* LocationService.swift in Sources */,
+				254E0B2C87ED4A10AD323237 /* MarkdownExportService.swift in Sources */,
+				186DCCD0435D429986D50865 /* Persistence.swift in Sources */,
+				FE0D9163B3F94F09BFB079D1 /* ProjectService.swift in Sources */,
+				E601A620BFE140BA921BD7B3 /* ResearchNoteService.swift in Sources */,
+				9187541C5651419583C216BC /* SceneService.swift in Sources */,
+				FEFD234D60394714A3BB2A1D /* SearchService.swift in Sources */,
+				CA2AA86B49A64BB1A2A18E8F /* SettingsService.swift in Sources */,
+				A6D9E300656246178E82AD98 /* StoryAtlasApp.swift in Sources */,
+				2E539B2EBC7C4338AAB5A99D /* ChapterEditorView.swift in Sources */,
+				D49ADACC1E314AC4A981D376 /* ChaptersMiddleView.swift in Sources */,
+				A9E2E784793444DCB68E0C79 /* CharacterEditorView.swift in Sources */,
+				DC3FEDEDA80745FBA232F48F /* CharactersMiddleView.swift in Sources */,
+				2453F3A039D743CD9B5C1521 /* ContentView.swift in Sources */,
+				2898EDE18DF948DA80478FB8 /* DashboardView.swift in Sources */,
+				0A28F03ED716440386752D78 /* DetailView.swift in Sources */,
+				5623EF269FE24DE182202070 /* LocationEditorView.swift in Sources */,
+				BD9311E40B1740C7A20E9968 /* LocationsMiddleView.swift in Sources */,
+				FD24A4549E954F6FB75A467B /* MiddleColumnView.swift in Sources */,
+				233FE20F50F74C9B88E9C922 /* ResearchNoteEditorView.swift in Sources */,
+				2E4044C6D111494F96C79DC7 /* ResearchNotesMiddleView.swift in Sources */,
+				3193F6A43DF3486BB4F9C6D1 /* SceneEditorView.swift in Sources */,
+				D0AF964350F6486683D1CC7D /* ScenesMiddleView.swift in Sources */,
+				34E4A1134ED34E41959A2637 /* SearchResultsView.swift in Sources */,
+				01DE86EDB1274C199D441C8B /* SettingsView.swift in Sources */,
+				95878E169F914DF8B57BF7B2 /* SidebarView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		796BDC4016BB4DE2AD2302EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = StoryAtlas;
+				INFOPLIST_KEY_LSMinimumSystemVersion = 27.0;
+				INFOPLIST_KEY_NSHighResolutionCapable = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.storyatlas.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		7E6949969ECC4A75AB4565C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = StoryAtlas;
+				INFOPLIST_KEY_LSMinimumSystemVersion = 27.0;
+				INFOPLIST_KEY_NSHighResolutionCapable = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.storyatlas.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		9BA418531B4749E5ADA3B56C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOMATIC = YES_AGGRESSIVE;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+				VERSION_INFO_SUFFIX = "";
+			};
+			name = Debug;
+		};
+		E3811203C3844BB2BCDD666F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOMATIC = YES_AGGRESSIVE;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+				VERSION_INFO_SUFFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		53BFC0A63A3B48BE886405F9 /* Build configuration list for PBXProject "StoryAtlas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BA418531B4749E5ADA3B56C /* Debug */,
+				E3811203C3844BB2BCDD666F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		699CFD6F090B46419C316C26 /* Build configuration list for PBXNativeTarget "StoryAtlas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E6949969ECC4A75AB4565C4 /* Debug */,
+				796BDC4016BB4DE2AD2302EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D1BDC445191249D8AF3BA27B /* Project object */;
+}
